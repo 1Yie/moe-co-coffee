@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/moe-co-coffee/(.*)",
+      "destination": "https://moe-co-coffee.vercel.app/$1"
+    },
+    {
+      "source": "/moe-co-coffee",
+      "destination": "https://moe-co-coffee.vercel.app"
+    }
+  ]
+}
